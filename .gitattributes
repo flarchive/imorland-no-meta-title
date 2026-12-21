@@ -1,0 +1,14 @@
+.gitattributes export-ignore
+.github export-ignore
+.gitignore export-ignore
+phpstan.neon export-ignore
+tests export-ignore
+js/src export-ignore
+js/forum.js export-ignore
+js/tsconfig.json export-ignore
+js/webpack.config.js export-ignore
+js/package.json export-ignore
+js/package-lock.json export-ignore
+
+js/dist/*.js -diff
+js/dist/*.map -diff
